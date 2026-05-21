@@ -6,6 +6,7 @@ import 'screens/auth/signup_screen.dart';
 import 'screens/user/home_screen.dart';
 import 'screens/user/my_appointments_screen.dart';
 import 'screens/admin/admin_dashboard.dart';
+import 'screens/doctor/doctor_dashboard.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -29,6 +30,7 @@ class MyApp extends StatelessWidget {
         '/login': (_) => LoginScreen(),
         '/home': (_) => HomeScreen(),
         '/admin': (_) => AdminDashboard(),
+        '/doctor': (_) => DoctorDashboard(),
         '/my-appointments': (_) => MyAppointmentsScreen(),
       },
     );

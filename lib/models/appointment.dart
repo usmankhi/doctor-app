@@ -6,7 +6,8 @@ class Appointment {
   String userName;
   String date;
   String time;
-  String status; // pending, confirmed, cancelled
+  String status;
+  bool rated;
 
   Appointment({
     required this.id,
@@ -17,6 +18,7 @@ class Appointment {
     required this.date,
     required this.time,
     required this.status,
+    this.rated = false,
   });
 
   factory Appointment.fromMap(Map<String, dynamic> map, String id) {
@@ -29,6 +31,7 @@ class Appointment {
       date: map['date'] ?? '',
       time: map['time'] ?? '',
       status: map['status'] ?? 'pending',
+      rated: map['rated'] ?? false,
     );
   }
 
@@ -41,6 +44,7 @@ class Appointment {
       'date': date,
       'time': time,
       'status': status,
+      'rated': rated,
     };
   }
 }
